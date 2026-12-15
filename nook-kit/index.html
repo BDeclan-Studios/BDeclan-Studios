@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Nook Kit — Support & Privacy</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 16px; line-height: 1.6;
+         padding: 40px max(16px, env(safe-area-inset-left, 0px)) 56px; -webkit-text-size-adjust: 100%; }
+  .page { position: relative; max-width: 680px; margin: 0 auto; background: var(--paper); padding: 40px clamp(20px, 5vw, 48px) 48px; }
+  .back { display: inline-block; color: var(--link); font-weight: var(--strong); text-decoration: none; margin-bottom: 16px; }
+  .back:hover, nav a:hover { text-decoration: underline; }
+  h1 { font-family: var(--display); margin: 0 0 4px; line-height: 1.1; }
+  .sub { color: var(--muted); margin: 0 0 24px; }
+  nav { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-bottom: 8px; }
+  nav a { color: var(--link); font-weight: var(--strong); text-decoration: none; }
+  section { padding-top: 24px; margin-top: 28px; }
+  h2 { font-family: var(--display); margin: 0 0 8px; line-height: 1.2; }
+  h3 { font-size: 1rem; font-weight: var(--strong); margin: 18px 0 2px; }
+  p, li { max-width: 62ch; }
+  p { margin: 0 0 10px; }
+  ul { padding-left: 20px; margin: 0 0 10px; }
+  .contact { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 12px 14px; margin: 12px 0; }
+  .email { font-weight: var(--strong); user-select: all; word-break: break-all; }
+  button { font: inherit; font-weight: var(--strong); cursor: pointer; min-height: 36px; padding: 6px 16px; }
+  button:focus-visible, a:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+  .note { color: var(--muted); font-size: .9rem; }
+  .apps { display: flex; flex-direction: column; gap: 16px; margin-bottom: 32px; }
+  .app-card { display: block; text-decoration: none; color: var(--ink); padding: 20px 24px; }
+  .app-card h2 { margin: 0 0 4px; }
+  .app-card p { margin: 0; color: var(--muted); }
+
+  :root {
+    --bg: #FBF8F6; --paper: #FFFFFF; --ink: #1F1B19; --muted: #645C57; --rule: #EDE3DD; --accent: #C2502A; --accent-soft: #FFEDE5;
+    --link: #B5461F; --focus: #C2502A;
+    --display: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif; --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif; --strong: 600;
+  }
+  @media (prefers-color-scheme: dark) { :root {
+    --bg: #141110; --paper: #1D1917; --ink: #F5EFEC; --muted: #B3A9A3; --rule: #342C28; --accent: #FF9461; --accent-soft: #3A2419;
+    --link: #FF9461; --focus: #FF9461; color-scheme: dark;
+  } }
+  .page { border: 1px solid var(--rule); border-radius: 14px; }
+  .tape { position: absolute; top: 0; left: 0; right: 0; height: 4px; border-radius: 14px 14px 0 0; background: var(--accent); }
+  h1 { font-size: 2.2rem; font-weight: 700; letter-spacing: -0.5px; }
+  h2 { font-size: 1.15rem; font-weight: 700; color: var(--accent); }
+  section { border-top: 1px solid var(--rule); }
+  .contact { background: var(--accent-soft); border: 1px solid var(--rule); border-radius: 10px; }
+  .email { font-weight: 600; }
+  button { color: #FFFFFF; background: var(--accent); border: 0; border-radius: 8px; }
+  @media (prefers-color-scheme: dark) { button { color: #141110; } }
+</style>
+</head>
+<body>
+
+<main class="page">
+  <div class="tape" aria-hidden="true"></div>
+  <a class="back" href="../">&larr; All Apps</a>
+  <h1>Nook Kit</h1>
+  <p class="sub">Build your own Home Screen widgets. No code needed.</p>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#items">What you can add</a>
+    <a href="#support">Support</a>
+    <a href="#privacy">Privacy Policy</a>
+  </nav>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>Nook Kit lets you design your own widgets for your Home Screen. Start from a template or a blank canvas, drag items anywhere, resize them, and style each one with your own colours, fonts and backgrounds. Your design shows up as a real widget that keeps itself up to date.</p>
+    <p>Made for iPhone and iPad, in light or dark mode.</p>
+  </section>
+
+  <section id="items">
+    <h2>What you can add</h2>
+    <h3>Free</h3>
+    <ul>
+      <li><strong>Time and dates:</strong> Date, Time, Clock Face, World Clock, Month, Countdown, Greeting</li>
+      <li><strong>Your day:</strong> Calendar, Up Next, Reminders</li>
+      <li><strong>Weather and sky:</strong> Weather, Forecast, Moon</li>
+      <li><strong>Your device and health:</strong> Battery, Battery Ring, Steps, Step Goal, Health Stat, Sleep</li>
+      <li><strong>Home and music:</strong> Home, Music</li>
+      <li><strong>Design:</strong> Text, Shape, Icon, Divider, Spacer, Progress, Daily Quote</li>
+    </ul>
+    <h3>Nook Kit Pro</h3>
+    <p>A one-time purchase of $4.99. No subscription.</p>
+    <ul>
+      <li><strong>Backgrounds:</strong> gradients, your own photos, and clear backgrounds that let your wallpaper show through</li>
+      <li><strong>Extra fonts:</strong> Serif and Mono styles</li>
+      <li><strong>Photos:</strong> use your own photos as items in a widget</li>
+      <li><strong>Online sources:</strong> News, Crypto, Currency, On This Day and Oura</li>
+    </ul>
+    <p class="note">Already bought Pro on another device? Open Settings in Nook Kit and tap Restore Purchase.</p>
+  </section>
+
+  <section id="support">
+    <h2>Support</h2>
+    <p>Having an issue, or have an idea for a new item? Email me and I'll get back to you.</p>
+    <div class="contact">
+      <span class="email" id="email">clubs.cosier4r@icloud.com</span>
+      <button type="button" id="copy">Copy email</button>
+    </div>
+    <p class="note">It helps to include your device model, which item or widget size, and a screenshot if you can.</p>
+
+    <h3>How do I add my widget to the Home Screen?</h3>
+    <p>Touch and hold an empty spot on your Home Screen until the apps jiggle, tap Edit then Add Widget, and choose Nook Kit. Pick the same size you designed, add it, then touch and hold the widget, tap Edit Widget and choose your design.</p>
+
+    <h3>Why isn't my widget showing my calendar, reminders, weather or health data?</h3>
+    <p>Each of these needs your permission. Open the iPhone Settings app, find Nook Kit, and turn on access for Calendars, Reminders, Location, Health, Home or Media &amp; Apple Music as needed. Health data comes from the Health app, so check that the app or device you use saves its data there.</p>
+
+    <h3>Why hasn't my widget updated yet?</h3>
+    <p>iOS decides how often widgets refresh, to save battery. Most items update within about 15 minutes. Saving a design in Nook Kit refreshes your widgets straight away.</p>
+
+    <h3>How do I connect Oura?</h3>
+    <p>With Pro, add the Oura item to a widget and follow the steps to sign in to your own Oura account. You can disconnect it at any time in Nook Kit's Settings.</p>
+  </section>
+
+  <section id="privacy">
+    <h2>Privacy Policy</h2>
+    <p class="note">Last updated 15 December 2026</p>
+    <p>Nook Kit is made by Brodie Campbell (BDStudios). We don't collect any personal data. There's no account or sign-in, no ads in this version, no analytics, and we don't run any servers.</p>
+    <ul>
+      <li><strong>Your designs</strong> and settings stay on your device, shared only between the Nook Kit app and its widgets.</li>
+      <li><strong>Calendar, Reminders, Health, Home, Music and Location</strong> are read on your device, only after you allow access, and only to show them in your widgets. This data never leaves your device and is never sent to us.</li>
+      <li><strong>Weather</strong> comes from Apple Weather. To show local weather, your device sends your location to Apple, under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</li>
+      <li><strong>Online sources</strong> (Pro): if you add News, Crypto, Currency or On This Day, your device fetches that information straight from the service you pick, such as the news site, CoinGecko, Frankfurter or Wikipedia. Those services can see your IP address, as with any website. Nothing about you is sent to them.</li>
+      <li><strong>Oura</strong> (Pro): if you connect your Oura account, Nook Kit keeps the sign-in on your device and reads your scores straight from Oura. You can disconnect at any time in Settings.</li>
+      <li><strong>Purchases</strong> are handled by Apple. We do not see your payment details.</li>
+      <li><strong>Emails you send</strong> for support are used only to reply to you.</li>
+    </ul>
+    <p>Nook Kit is a general-audience app, is not directed at children under 13, and does not knowingly collect information from children.</p>
+    <p>If this policy changes, the new version will be posted on this page. Questions? Email the address above.</p>
+  </section>
+</main>
+
+<script>
+  document.getElementById('copy').addEventListener('click', function () {
+    var btn = this, text = document.getElementById('email').textContent;
+    function done() { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = 'Copy email'; }, 1500); }
+    function fallback() {
+      var r = document.createRange(); r.selectNodeContents(document.getElementById('email'));
+      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+      btn.textContent = 'Selected';
+    }
+    try { navigator.clipboard.writeText(text).then(done, fallback); } catch (e) { fallback(); }
+  });
+</script>
+</body>
+</html>
