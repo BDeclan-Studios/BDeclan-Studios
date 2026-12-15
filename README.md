@@ -12,6 +12,7 @@ Paste these into App Store Connect: **Support URL** under App Information, and *
 | --- | --- | --- |
 | Cookie Bakery | https://bdeclan-studios.github.io/BDeclan-Studios/cookie-bakery/ | https://bdeclan-studios.github.io/BDeclan-Studios/cookie-bakery/#privacy |
 | Game Den | https://bdeclan-studios.github.io/BDeclan-Studios/game-den/ | https://bdeclan-studios.github.io/BDeclan-Studios/game-den/#privacy |
+| Nook Kit | https://bdeclan-studios.github.io/BDeclan-Studios/nook-kit/ | https://bdeclan-studios.github.io/BDeclan-Studios/nook-kit/#privacy |
 | Mind Age | https://bdeclan-studios.github.io/BDeclan-Studios/mind-age/ | https://bdeclan-studios.github.io/BDeclan-Studios/mind-age/#privacy |
 | Save Point | https://bdeclan-studios.github.io/BDeclan-Studios/savepoint/ | https://bdeclan-studios.github.io/BDeclan-Studios/savepoint/#privacy |
 | Stack Café | https://bdeclan-studios.github.io/BDeclan-Studios/stack-cafe/ | https://bdeclan-studios.github.io/BDeclan-Studios/stack-cafe/#privacy |
